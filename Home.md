@@ -1,0 +1,1 @@
+This project is a settlers game clone for commodore 64
